@@ -52,23 +52,23 @@ Pode:
 
 ---
 
-**Requisitos Funcionais**
+## Requisitos Funcionais
 
-### RF001 – Cadastro de usuário
+**RF001 – Cadastro de usuário**
 O sistema deve permitir o cadastro de novos usuários utilizando um código de convite válido.
 
 Prioridade: Essencial
 
 ---
 
-### RF002 – Autenticação de usuário
+**RF002 – Autenticação de usuário**
 O sistema deve permitir que usuários autenticados acessem as funcionalidades da plataforma.
 
 Prioridade: Essencial
 
 ---
 
-### RF003 – Criação de projetos
+**RF003 – Criação de projetos**
 Usuários autenticados devem poder criar projetos contendo:
 
 - nome
@@ -80,28 +80,28 @@ Prioridade: Essencial
 
 ---
 
-### RF004 – Participação em projetos
+**RF004 – Participação em projetos**
 Usuários devem poder participar de projetos assumindo responsabilidades em stacks específicas.
 
 Prioridade: Essencial
 
 ---
 
-### RF005 – Registro de habilidades
+**RF005 – Registro de habilidades**
 Usuários devem poder registrar suas habilidades técnicas.
 
 Prioridade: Importante
 
 ---
 
-### RF006 – Feedback entre participantes
+**RF006 – Feedback entre participantes**
 Usuários participantes de um mesmo projeto devem poder avaliar outros participantes.
 
 Prioridade: Importante
 
 ---
 
-### RF007 – Portfólio público
+**RF007 – Portfólio público**
 Usuários devem possuir uma página pública com histórico de participação em projetos.
 
 Prioridade: Importante
