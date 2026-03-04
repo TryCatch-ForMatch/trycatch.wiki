@@ -17,42 +17,42 @@ Objetivo: garantir a integridade do sistema de avaliações.
 
 ---
 
-### RN002 – Apenas participantes do projeto podem avaliar outros participantes
+**RN002** – Apenas participantes do projeto podem avaliar outros participantes
 Somente usuários que participam do mesmo projeto podem enviar feedback entre si.
 
 Objetivo: garantir que avaliações sejam feitas por pessoas que realmente colaboraram no projeto.
 
 ---
 
-### RN003 – Feedback não pode ser editado após envio
+**RN003** – Feedback não pode ser editado após envio
 Após o envio de um feedback, ele não pode ser alterado ou removido.
 
 Objetivo: garantir rastreabilidade e confiabilidade nas avaliações.
 
 ---
 
-### RN004 – Projetos devem possuir ao menos uma stack
+**RN004** – Projetos devem possuir ao menos uma stack
 Todo projeto cadastrado na plataforma deve possuir pelo menos uma tecnologia associada.
 
 Objetivo: permitir melhor organização dos projetos e facilitar a busca por colaboradores.
 
 ---
 
-### RN005 – Usuários só podem assumir stacks disponíveis no projeto
+**RN005** – Usuários só podem assumir stacks disponíveis no projeto
 Ao participar de um projeto, o usuário deve escolher uma stack previamente definida pelo criador do projeto.
 
 Objetivo: garantir coerência na composição das equipes.
 
 ---
 
-### RN006 – Apenas administradores podem cadastrar stacks globais
+**RN006** – Apenas administradores podem cadastrar stacks globais
 Stacks disponíveis no sistema devem ser gerenciadas exclusivamente por administradores.
 
 Objetivo: manter padronização das tecnologias cadastradas na plataforma.
 
 ---
 
-### RN007 – Um usuário deve estar autenticado para realizar ações no sistema
+**RN007** – Um usuário deve estar autenticado para realizar ações no sistema
 Operações como criar projetos, participar de projetos ou enviar feedback exigem autenticação do usuário.
 
 Objetivo: garantir segurança e controle das ações realizadas.
