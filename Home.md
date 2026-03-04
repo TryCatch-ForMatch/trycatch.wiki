@@ -17,8 +17,8 @@ requisitos do sistema e funcionamento da plataforma.
 
 ## 👥 Colaboração
 
-- [Regras de Colaboração e Git Flow](Regras-de-Colaboração)
-- [Guia para Contribuidores](Guia-de-Contribuicao)
+- [Regras de Colaboração e Git Flow](Regras-de-Colaboração#regras-de-colaboração-e-git-flow)
+- [Guia para Contribuidores](Regras-de-Colaboração#guia-de-contribuição)
 
 ---
 
