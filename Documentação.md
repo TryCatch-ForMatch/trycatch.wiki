@@ -2,11 +2,11 @@
 
 ## Visão Geral
 
-Este documento descreve os requisitos funcionais e não funcionais do sistema **TryCatch 4 Match**.
+Este documento descreve os requisitos funcionais e não funcionais do sistema **TryCatch 4Match**.
 
 O objetivo deste documento é formalizar as funcionalidades do sistema, orientar o desenvolvimento, apoiar testes e facilitar a manutenção da plataforma.
 
-O TryCatch 4 Match é uma plataforma que permite a organização de projetos colaborativos de software, possibilitando a formação de equipes com base em stacks tecnológicas e habilidades dos participantes.
+O TryCatch 4Match é uma plataforma que permite a organização de projetos colaborativos de software, possibilitando a formação de equipes com base em stacks tecnológicas e habilidades dos participantes.
 
 ---
 
@@ -138,7 +138,7 @@ O sistema deve manter alta disponibilidade para acesso dos usuários.
 
 ## Visão Geral
 
-O TryCatch 4 Match é uma aplicação web desenvolvida utilizando arquitetura moderna baseada em separação entre frontend, backend e banco de dados.
+O TryCatch 4Match é uma aplicação web desenvolvida utilizando arquitetura moderna baseada em separação entre frontend, backend e banco de dados.
 
 A aplicação permite interação entre usuários para criação e participação em projetos colaborativos.
 
