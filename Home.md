@@ -9,7 +9,7 @@ requisitos do sistema e funcionamento da plataforma.
 
 ## 📚 Documentação
 
-- [Documento de Requisitos (SRS)](Documento-de-Requisitos)
+- [Documento de Requisitos (SRS)](Documentacao)
 - [Arquitetura do Sistema](Arquitetura-do-Sistema)
 - [Modelo de Dados](Modelo-de-Dados)
 
