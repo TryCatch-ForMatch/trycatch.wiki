@@ -10,7 +10,7 @@ requisitos do sistema e funcionamento da plataforma.
 ## 📚 Documentação
 
 - [Documento de Requisitos (SRS)](Documentação)
-- [Arquitetura do Sistema](Arquitetura-do-Sistema)
+- [Arquitetura do Sistema](https://github.com/TryCatch-ForMatch/trycatch/wiki/Documenta%C3%A7%C3%A3o#arquitetura-do-sistema)
 - [Modelo de Dados](Modelo-de-Dados)
 
 ---
