@@ -1,6 +1,6 @@
 # Documento de Requisitos
 
-***Visão Geral***
+**Visão Geral**
 
 Este documento descreve os requisitos funcionais e não funcionais do sistema **TryCatch 4Match**.
 
@@ -10,7 +10,7 @@ O TryCatch 4Match é uma plataforma que permite a organização de projetos cola
 
 ---
 
-## Escopo do Produto
+**Escopo do Produto**
 
 O sistema permite:
 
@@ -24,15 +24,15 @@ O objetivo da plataforma é facilitar a colaboração entre desenvolvedores e in
 
 ---
 
-## Usuários do Sistema
+**Usuários do Sistema**
 
-### Visitante
+**Visitante**
 Usuário não autenticado que pode visualizar:
 
 - projetos públicos
 - portfólios públicos
 
-### Usuário Registrado
+**Usuário Registrado**
 Usuário autenticado que pode:
 
 - criar projetos
@@ -40,7 +40,7 @@ Usuário autenticado que pode:
 - registrar habilidades
 - manter seu portfólio
 
-### Administrador
+**Administrador**
 Responsável pela manutenção da plataforma.
 
 Pode:
@@ -52,7 +52,7 @@ Pode:
 
 ---
 
-## Requisitos Funcionais
+**Requisitos Funcionais**
 
 ### RF001 – Cadastro de usuário
 O sistema deve permitir o cadastro de novos usuários utilizando um código de convite válido.
